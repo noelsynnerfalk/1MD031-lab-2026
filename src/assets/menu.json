@@ -1,0 +1,28 @@
+
+
+[
+    {
+        "name": "Smaskig burgare",
+        "kCal": 850,
+        "lactose":true,
+        "gluten":true,
+        "url": "https://s7d1.scene7.com/is/image/mcdonalds/Big_Arch:nutrition-calculator-tile?fmt=png-alpha"
+    },
+
+    {
+        "name": "Smaskigare burgare",
+        "kCal": 850,
+        "lactose":false,
+        "gluten":true,
+        "url": "https://s7d1.scene7.com/is/image/mcdonalds/Tasty:nutrition-calculator-tile?fmt=png-alpha"
+    },
+
+    {
+        "name": "Smaskigaste burgaren",
+        "kCal": 850,
+        "lactose":true,
+        "gluten":false,
+        "url": "https://s7d1.scene7.com/is/image/mcdonalds/McFeast2:nutrition-calculator-tile?fmt=png-alpha"
+    }
+]
+

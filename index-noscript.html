@@ -1,0 +1,223 @@
+<!DOCTYPE HTML>
+
+<html lang="sv">
+   <head>
+       <title>Noels nattkrubb</title>
+       <meta charset="utf-8"/>
+        <link rel="stylesheet" type="text/css" href="public/css/style.css">
+
+   </head>
+
+   <body>
+
+   <main>
+
+        <header>
+                        <div class="Rubrik">
+            <h1>Noels nattkrubb</h1>
+                        </div>
+        </header>
+
+        
+        <section class = "Burgardel">
+            <h2> Välj din burgare   </h2>
+            <div class="Burger_row">
+            <div>
+                <section class="Burgare">
+                <span id="Burgare1">
+                <h3> Burgare 1   </h3>
+                </span>
+                <img 
+                    src = "https://www.burgerdudes.se/wp-content/uploads/2024/04/fett_gott_beirut_26mar24_insta.jpg" 
+                    alt = "Fet burgare" 
+                    style ="width: 200px">
+
+                <section class="Allergiinformation">
+                <p>Allergiinformation </p>
+                <ul>
+                    <li>Gluten</li>
+                    <li>Laktos</li>
+                    <li>Fisk</li>
+                </ul>
+                </section>
+                </section>
+            </div>
+
+            <div>
+                <section class="Burgare">
+                <span id="Burgare2">
+                <h3> Burgare 2   </h3>
+                </span>
+                <img 
+                    src = "https://www.burgerdudes.se/wp-content/uploads/2024/04/fett_gott_beirut_26mar24_insta.jpg" 
+                    alt = "Fet burgare" 
+                    style ="width: 200px">
+                <section class="Allergiinformation">
+                <p>Allergiinformation </p>
+                    <ul>    
+                    <li>Gluten</li>
+                    <li>Laktos</li>
+                    <li>Nötkött</li>
+                    </ul>
+                </section>
+                </section>
+            </div>
+
+            <div>
+                <section class="Burgare">
+                <span id="Burgare3">
+                <h3> Burgare 3   </h3>
+                </span>
+                <img 
+                    src = "https://www.burgerdudes.se/wp-content/uploads/2024/04/fett_gott_beirut_26mar24_insta.jpg" 
+                    alt = "Fet burgare" 
+                    style ="width: 200px">
+                <section class="Allergiinformation">
+                    <p>
+                        Allergiinformation
+                    </p>
+                <ul>
+                    <li>Gluten</li>
+                    <li>Laktos</li>
+                    <li>Fläsk</li>
+                </ul>
+                </section>
+                </section>
+            </div>
+     </div>
+     </section>
+    
+
+    <section class ="Beställningsuppgifter">
+        <h2> Beställningsuppgifter   </h2>
+
+        <form>
+            <p>
+                <label 
+                    for="namn">Namn
+                </label><br>
+                
+                <input 
+                    type="text" 
+                    id="namn" 
+                    name="namn" 
+                    required="required" 
+                    placeholder="Fullständigt namn">
+            </p>
+
+            <p>
+                <label for="email">E-mail</label><br>
+
+                <input 
+                    type="email" 
+                    id="email" 
+                    name="email"
+                    required
+                    placeholder="Fullständig e-post">
+            </p>
+
+            <p>
+                <label for="gata">Adress</label><br>
+                <input 
+                    type="text" 
+                    id="gata" 
+                    name="gata" 
+                    required="required" 
+                    placeholder="Gatunamn">
+            </p>
+
+            <p>
+                <label for="husnummer">Husnummer</label><br>
+                <input 
+                type="number" 
+                id="husnummer" 
+                name = "husnummer"
+                required = "required">
+            </p>
+
+            <p>
+                <label for="postnummer">Postnummer</label><br>
+                <input 
+                    type="text" 
+                    id="postnummer" 
+                    name="postnummer" 
+                    required="required" 
+                    placeholder="">
+            </p>
+
+            <div>
+            <fieldset>
+                <legend> Vad är ditt kön</legend>
+                    <div>
+                        <input 
+                            type="radio" 
+                            id="Man" 
+                            name="kön" 
+                            value="man">
+                        <label for="Man">Man</label>
+                    </div>
+
+                    <div>
+                        <input 
+                            type="radio" 
+                            id="Kvinna" 
+                            name="kön" 
+                            value="kvinna" />
+                        <label for="Kvinna">Kvinna</label>
+                    </div>
+
+                    <div>
+                        <input 
+                            type="radio" 
+                            id="NA" 
+                            name="kön" 
+                            value="N/A">
+                        <label for="NA">Vill ej ange</label>
+                    </div>
+            </fieldset>
+            </div>
+
+            <div>
+                <h2>
+                    Betalningsmetod
+                </h2>
+
+                <p>
+                    <label for="kund">Betalsätt</label><br>
+                    <select id="kund" name="betalsätt" required>
+
+                        <option selected = "selected">
+                        Välj betalsätt
+                        </option>
+
+                        <option>Kort</option>
+
+                        <option>Swish</option>
+
+                        <option>Betala på plats</option>
+
+                    </select>
+                </p>
+
+            </div>
+
+        </form>
+
+    </section>
+
+    <button type="submit">
+        <img 
+            src="https://cdn-icons-png.flaticon.com/512/3500/3500833.png" 
+            style = "width: 30px;">
+        Klar med beställning
+    </button>
+
+</main>
+
+<hr>
+    <p>
+        &copy; Noels nattkrubb AB
+    </p>
+
+</body>
+</html>
